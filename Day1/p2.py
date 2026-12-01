@@ -1,6 +1,6 @@
 ids = {}
 
-with open("input.txt", 'r') as f:
+with open("Data/input1.txt", 'r') as f:
     for line in f:
         key = int(line.strip('\n'))
         if key in ids:
